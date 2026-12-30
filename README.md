@@ -8,7 +8,7 @@ Mechanical Engineering Student, Purdue University, Class of 203
   
 **Method:** 
 
-Worked in group of four to develop a Python program modeling biofuel mass and energy conservation based on chosen site layout and product lines within the facility
+Worked in a group of four to develop a Python program modeling biofuel mass and energy conservation based on chosen site layout and product lines within the facility
 
 **My Role:**
 
