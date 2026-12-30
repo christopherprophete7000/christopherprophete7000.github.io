@@ -4,9 +4,13 @@ Mechanical Engineering Student, Purdue University, Class of 2030
 ## Corn Sugar-to-Ethanol Biofuel Facility Model
 **Problem:** Designing a facility that converts corn sugar into ethanol for transportation fuel
 
-**Method:** Worked in group of 4 to perform cost and energy analyses using Excel to determine optimal product lines and site layout for the facility; Developed a Python program within a team of four modeling biofuel mass and energy conservation to determine optimal energy inputs based on chosen product lines within the facility
+**Method:** 
+
+Worked in group of four to develop a Python program modeling biofuel mass and energy conservation based on chosen site layout and product lines within the facility
 
 **My Role:**
+
+Perform cost and energy analyses using Microsoft Excel to determine optimal product lines and site layout for the facility
 
 **Results:**
 
