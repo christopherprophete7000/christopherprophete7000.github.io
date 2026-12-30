@@ -18,5 +18,6 @@ Performed cost and energy analyses using Microsoft Excel to determine optimal pr
 - Total operation cost of $1,839,412.95
 
 ![Facility Diagram](Facility%20Diagram.png)
+![Facility Model Code](FacilityModelCode.py)
 
 **Next Improvement:** Testing more pipe layouts to reduce cost and improve energy efficiency.
