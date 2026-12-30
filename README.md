@@ -1,10 +1,11 @@
 # Christopher Prophete's Projects
-Mechanical Engineering Student, Purdue University, Class of 2030
+Mechanical Engineering Student, Purdue University, Class of 203
 
 ## Corn Sugar-to-Ethanol Biofuel Facility Model
 **Problem:** Designing a facility that converts corn sugar into ethanol for transportation fuel
 - **Inputs:** Mass and Volumetric Flow Rates (MFR and VFR) of corn sugar solution
 - **Outputs:** MFR of ethanol, VFR of final solution, and total operating cost
+  
 **Method:** 
 
 Worked in group of four to develop a Python program modeling biofuel mass and energy conservation based on chosen site layout and product lines within the facility
