@@ -22,3 +22,21 @@ Performed cost and energy analyses using Microsoft Excel to determine optimal pr
 ![Facility Model Code](FacilityModelCode.py)
 
 **Next Improvement:** Testing more pipe layouts to reduce cost and improve energy efficiency.
+
+## CAD Design (Fusion 360)
+
+### Purdue Pete's Hammer
+
+**Goal:** Recreating a univserity symbol of strength, grit, and hands-on engineering
+
+**My Design:** A handle, body, and head of the hammer combined to form one component
+
+**Iterations:**
+- Increased handle thickness to make it easier to hold
+- Lofted the back of the hammer to better represent the original design
+- Added a dark grey, metallic appearance to the component
+![Hammer Render Normal View](HammerRender.png)
+![Hammer Render Top View](HammerRenderTop.png)
+[View the 3D model](Purdue%20Pete's%20Hammer.stl)
+
+**Next Step:** Adjust the loft in the hammer head to make it more straight
