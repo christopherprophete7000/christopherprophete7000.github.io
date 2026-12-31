@@ -19,6 +19,7 @@ Performed cost and energy analyses using Microsoft Excel to determine optimal pr
 - Energy Return on investment of 9.72x
 - Total operating cost of $1,839,412.95
 ![Facility Diagram](Facility%20Diagram.png)
+
 [Facility Model Code](https://github.com/christopherprophete7000/christopherprophete7000.github.io/blob/main/FacilityModelCode.py)
 
 **Next Improvement:** Testing more pipe layouts to reduce cost and improve energy efficiency
